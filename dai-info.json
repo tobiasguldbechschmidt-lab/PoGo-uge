@@ -1,10 +1,10 @@
 {
-  "season": "GO Pass: November",
+  "season": "GO Pass: December",
   "rank": 50,
   "base_minutes": 15,
   "upgraded_minutes": 30,
   "multiplier": 2,
   "official_go_pass": "https://pokemongo.com/go-pass",
   "official_incense": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2480-what-are-incense/",
-  "updated_utc": "2026-11-30T17:03:51+00:00"
+  "updated_utc": "2026-12-01T23:58:18+00:00"
 }
